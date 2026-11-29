@@ -26,6 +26,7 @@ Update everything with `scoop update *`.
 | [HVAC Network Scanner](https://github.com/jamesccupps/HVAC-Network-Scanner) | `scoop install jamesccupps/hvac-network-scanner` | Read-only discovery and audit of building automation networks |
 | [NetSentinel](https://github.com/jamesccupps/NetSentinel) | `scoop install jamesccupps/netsentinel` | Network monitor and intrusion detection (needs Npcap) |
 | [NoteForge](https://github.com/jamesccupps/NoteForge) | `scoop install jamesccupps/noteforge` | Encrypted, offline, OneNote-style notes |
+| [Driftwatch](https://github.com/jamesccupps/Driftwatch) | `scoop install jamesccupps/driftwatch` | Finds changes AI coding agents made without saying, and lists every refusal and safety flag |
 
 Settings and data stay in each app's usual folder in your profile (`%APPDATA%`, `%LOCALAPPDATA%` or
 `.netsentinel`), so they survive Scoop updates and uninstalls.
