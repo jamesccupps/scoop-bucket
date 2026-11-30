@@ -1,13 +1,13 @@
 {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "Checks the work AI coding agents did for you for changes they didn't tell you about, and lists every refusal and safety flag in your Claude Code and claude.ai chats.",
     "homepage": "https://github.com/jamesccupps/Driftwatch",
     "license": "MIT",
     "notes": "Settings are kept in %APPDATA%\\Driftwatch and reports in %APPDATA%\\Driftwatch\\reports.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jamesccupps/Driftwatch/releases/download/v1.1.0/Driftwatch-win64.zip",
-            "hash": "b5fbbcf16b2bfa76b548f6cac33b76992735a5222aa1037b0737efd457484bbf"
+            "url": "https://github.com/jamesccupps/Driftwatch/releases/download/v1.2.0/Driftwatch-win64.zip",
+            "hash": "607a8a2ac050465793bd0416d47e7174b069fcf05d3d6f24c8ec2c18ecb20d93"
         }
     },
     "extract_dir": "Driftwatch",
